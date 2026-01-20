@@ -1,0 +1,129 @@
+/* GLOBAL STYLES */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* NAVBAR */
+nav {
+  width: 100%;
+  background: #111;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #222;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00aaff;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00aaff;
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding-top: 150px;
+  padding-bottom: 80px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #ccc;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 10%;
+  text-align: center;
+  border-top: 1px solid #222;
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #00aaff;
+}
+
+.section p {
+  font-size: 18px;
+  color: #ccc;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* IMAGE */
+.center-img {
+  display: block;
+  margin: 40px auto;
+  border-radius: 10px;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  border-top: 1px solid #222;
+  margin-top: 60px;
+  color: #888;
+}
+
+footer span {
+  color: #00aaff;
+}
+
+/*.chatbot-frame {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 350px;
+  height: 430px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 170, 255, 0.4);
+  z-index: 9999;
+}*/
+
+df-messenger {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+
+  /* Theme colors */
+  --df-messenger-button-titlebar-color: #111;
+  --df-messenger-button-titlebar-font-color: #fff;
+  --df-messenger-chat-background-color: #152f50;
+  --df-messenger-font-color: #fff;
+  --df-messenger-send-icon: #00aaff;
+  --df-messenger-user-message: #222;
+  --df-messenger-bot-message: #00aaff;
+  --df-messenger-chip-background: #1e3452;
+}
